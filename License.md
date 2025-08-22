@@ -1,5 +1,5 @@
 
-This project is released under the **MIT License**.
+This project is Open Source and released under the **MIT License**.
 
 Copyright (c) 2025 Nitay Neeman - **ΣUM Matrix**
 
